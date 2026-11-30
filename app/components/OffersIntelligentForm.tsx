@@ -1,6 +1,8 @@
 // app/components/OffersIntelligentForm.tsx
 "use client";
 
+import PrivacyNotice from "./PrivacyNotice";
+
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 
@@ -101,6 +103,7 @@ export default function OffersIntelligentForm() {
 
   return (
     <form onSubmit={handleSubmit} className="grid gap-8">
+      <PrivacyNotice flow="offers" />
       {/* SECTION: Website type */}
       <div className="grid gap-3 sm:grid-cols-2">
         <TypeCard

@@ -1,9 +1,10 @@
 "use client";
 
+import type { ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import LocaleLink from "./LocaleLink";
 
-export default function Footer() {
+export default function Footer({ settings }: { settings: ReactNode }) {
   const t = useTranslations("footer");
 
   return (
@@ -51,6 +52,7 @@ export default function Footer() {
             >
               {t("cookies")}
             </LocaleLink>
+            {settings}
           </div>
         </div>
 

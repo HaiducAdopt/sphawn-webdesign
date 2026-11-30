@@ -1,5 +1,7 @@
 "use client";
 
+import PrivacyNotice from "../components/PrivacyNotice";
+
 import { FormEvent, useState } from "react";
 import { useTranslations } from "next-intl";
 
@@ -65,6 +67,7 @@ export default function ContactClient() {
           onSubmit={handleSubmit}
           className="mt-12 space-y-5 bg-slate-900/50 border border-slate-800/70 rounded-2xl p-6 backdrop-blur-xl shadow-[0_20px_60px_rgba(15,23,42,0.9)]"
         >
+          <PrivacyNotice flow="contact" />
           {/* Name */}
           <div className="flex flex-col gap-2">
             <label className="text-sm text-slate-200" htmlFor="name">

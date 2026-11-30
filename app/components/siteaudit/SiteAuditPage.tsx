@@ -1,5 +1,7 @@
 "use client";
 
+import PrivacyNotice from "../PrivacyNotice";
+
 import { useEffect, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import LocaleLink from "../LocaleLink";
@@ -755,6 +757,8 @@ export default function SiteAuditPage() {
     <main className="min-h-screen overflow-x-hidden bg-[#070A12] text-white">
       <div className="mx-auto w-full max-w-7xl overflow-x-hidden px-4 py-20 sm:px-6 lg:px-8">
         <SiteAuditHero />
+
+        <PrivacyNotice flow="siteaudit" className="mb-4" />
 
         <SiteAuditUrlForm
           url={url}

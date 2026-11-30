@@ -537,6 +537,27 @@
     }
   ]
   },
+  "cookieConsent": {
+    "title": "Your privacy choices",
+    "intro": "Sphawn uses necessary storage to run the site and remember your choice. With your permission, Vercel measures website visits. You can change your choice under Cookie Settings.",
+    "policy": "Cookie Statement",
+    "settings": "Cookie Settings",
+    "accept": "Accept all",
+    "reject": "Reject optional",
+    "preferences": "Preferences",
+    "necessary": "Necessary storage supports site functions and remembers your choice. It is always active.",
+    "analytics": "Analytics",
+    "analyticsDescription": "Allow Vercel Web Analytics to measure visits and help Sphawn understand how the site is used.",
+    "save": "Save preferences",
+    "cancel": "Cancel"
+  },
+  "privacyNotices": {
+    "policy": "Privacy Policy",
+    "contact": "We send your contact details and message to our mailbox so we can reply to your request.",
+    "offers": "We use your contact details, project information and uploads to assess your request. We store submissions in Firebase and send a notification with request details to our mailbox. Upload only files you are authorised to share.",
+    "siteaudit": "Google PageSpeed processes the submitted URLs. OpenAI may process domains and audit findings for explanations or comparisons. The saved report can be viewed by anyone with its link. Submit public URLs without credentials, personal data or private links.",
+    "securityAudit": "The server contacts the domain to run the checks. If you download a PDF, the server creates it on request and sends it to your device without saving a copy. Enter a public domain you are authorised to check."
+  },
   "cookieStatement": {
     "meta": {
       "title": "Cookie Statement | Sphawn",
@@ -547,46 +568,38 @@
       "intro": "This Cookie Statement explains how cookies and similar technologies are used on the Sphawn website.",
       "sections": [
         {
-          "title": "1. What are cookies?",
+          "title": "Cookies and similar technologies",
           "paragraphs": [
-            "Cookies are small text files stored on your device when you visit a website.",
-            "They are commonly used to ensure websites function properly and to provide insights into website usage."
+            "We use browser storage to support site features and remember your choices. Optional analytics starts only when you allow it."
           ]
         },
         {
-          "title": "2. Cookies used on this website",
+          "title": "Sphawn preferences and site functions",
           "paragraphs": [
-            "This website does not use tracking cookies, marketing cookies or advertising cookies.",
-            "We do not track individual users and we do not create user profiles."
+            "sphawn-cookie-preferences (Sphawn) stores your choice and its configuration version in localStorage. It lasts until browser storage is cleared or the choice is replaced. A new configuration version prompts for a fresh choice.",
+            "NEXT_LOCALE (next-intl) is a functional session cookie that remembers the site language when needed. Firebase Authentication uses browser storage to keep administrators signed in. These functions are independent of optional analytics."
           ]
         },
         {
-          "title": "3. Analytics",
+          "title": "Optional analytics",
           "paragraphs": [
-            "We use Vercel Analytics to gain basic insights into website traffic. Vercel Analytics:"
-          ],
-          "list": [
-            "Does not use cookies",
-            "Does not collect personal data",
-            "Does not identify individual visitors",
-            "Is GDPR-compliant by default"
+            "Vercel Web Analytics measures visits without placing analytics cookies. It can process page paths, referrers and device information. Vercel documents a 24-hour visitor identifier lifetime. This is separate from the analytics reporting window."
           ]
         },
         {
-          "title": "4. Managing cookies",
+          "title": "GPS Lab",
           "paragraphs": [
-            "Since this website does not use tracking or marketing cookies, there is no need to manage cookie preferences or provide consent.",
-            "You can still control and delete cookies through your browser settings at any time."
+            "If you use GPS Lab, Sphawn stores an unfinished route in localStorage as gpsLabDraft_v1. The draft has no automatic expiry and can be cleared in the tool or through browser settings. The map loads tiles from OpenStreetMap."
           ]
         },
         {
-          "title": "5. Changes to this statement",
+          "title": "Change or withdraw your choice",
           "paragraphs": [
-            "This Cookie Statement may be updated if the website functionality changes or if cookies are introduced in the future."
+            "Open Cookie Settings in the footer at any time. Turn off Analytics and save your preferences to withdraw permission. The site tools remain available after you reject optional analytics."
           ]
         }
       ],
-      "lastUpdated": "Last updated: 18 December 2025"
+      "lastUpdated": "Last updated: 30 November 2026"
     }
   },
     "terms": {
@@ -764,8 +777,7 @@
         {
           "title": "Analytics (Vercel)",
           "paragraphs": [
-            "This website uses privacy-friendly analytics provided by Vercel to analyse overall website usage and improve performance.",
-            "These analytics do not use cookies and are not intended to identify individual users."
+            "Vercel Web Analytics measures site usage only if you allow it in Cookie Settings. You can withdraw permission from the footer at any time."
           ]
         },
         {

@@ -4,8 +4,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
 
 import Navbar from "../components/Navbar";
-import Footer from "../components/Footer";
-import { Analytics } from "@vercel/analytics/react";
+import CookieConsent from "../components/CookieConsent";
 import Script from "next/script";
 
 const siteUrl = "https://www.sphawn.nl";
@@ -88,9 +87,7 @@ export default async function LocaleLayout({
     <NextIntlClientProvider locale={locale} messages={messages}>
       <Navbar />
       {children}
-      <Footer />
-
-      <Analytics />
+      <CookieConsent />
 
       <Script
         id="org-schema"

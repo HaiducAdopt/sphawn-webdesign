@@ -537,6 +537,27 @@
     }
   ]
   },
+  "cookieConsent": {
+    "title": "Jouw privacykeuzes",
+    "intro": "Sphawn gebruikt noodzakelijke opslag om de site te laten werken en je keuze te onthouden. Met jouw toestemming meet Vercel websitebezoeken. Je kunt je keuze wijzigen via Cookie-instellingen.",
+    "policy": "Cookieverklaring",
+    "settings": "Cookie-instellingen",
+    "accept": "Alles accepteren",
+    "reject": "Optionele cookies weigeren",
+    "preferences": "Voorkeuren",
+    "necessary": "Noodzakelijke opslag ondersteunt de werking van de site en onthoudt je keuze. Deze staat altijd aan.",
+    "analytics": "Statistieken",
+    "analyticsDescription": "Sta Vercel Web Analytics toe om bezoeken te meten, zodat Sphawn inzicht krijgt in het gebruik van de website.",
+    "save": "Voorkeuren opslaan",
+    "cancel": "Annuleren"
+  },
+  "privacyNotices": {
+    "policy": "Privacyverklaring",
+    "contact": "We sturen je contactgegevens en bericht naar onze mailbox om je verzoek te beantwoorden.",
+    "offers": "We gebruiken je contactgegevens, projectinformatie en uploads om je aanvraag te beoordelen. We slaan aanvragen op in Firebase en sturen een melding met aanvraaggegevens naar onze mailbox. Upload alleen bestanden die je mag delen.",
+    "siteaudit": "Google PageSpeed verwerkt de ingevoerde URL’s. OpenAI kan domeinen en auditbevindingen verwerken voor uitleg of vergelijkingen. Iedereen met de link kan het opgeslagen rapport bekijken. Gebruik openbare URL’s zonder inloggegevens, persoonsgegevens of privélinks.",
+    "securityAudit": "De server benadert het domein om de controles uit te voeren. Als je een PDF downloadt, maakt de server die op verzoek en stuurt die naar je apparaat zonder een kopie te bewaren. Voer een openbaar domein in dat je mag controleren."
+  },
   "cookieStatement": {
     "meta": {
       "title": "Cookieverklaring | Sphawn",
@@ -547,46 +568,38 @@
       "intro": "Deze cookieverklaring legt uit hoe cookies en vergelijkbare technologieën worden gebruikt op de website van Sphawn.",
       "sections": [
         {
-          "title": "1. Wat zijn cookies?",
+          "title": "Cookies en vergelijkbare technieken",
           "paragraphs": [
-            "Cookies zijn kleine tekstbestanden die op je apparaat worden opgeslagen wanneer je een website bezoekt.",
-            "Ze worden vaak gebruikt om websites goed te laten functioneren en om inzicht te krijgen in het gebruik van de website."
+            "We gebruiken browseropslag om functies van de site te ondersteunen en je keuze te onthouden. Optionele statistieken starten pas na jouw toestemming."
           ]
         },
         {
-          "title": "2. Cookies op deze website",
+          "title": "Voorkeuren en functies van Sphawn",
           "paragraphs": [
-            "Deze website gebruikt geen trackingcookies, marketingcookies of advertentiecookies.",
-            "Wij volgen geen individuele gebruikers en maken geen gebruikersprofielen aan."
+            "sphawn-cookie-preferences (Sphawn) bewaart je keuze en de configuratieversie in localStorage. De keuze blijft staan totdat de browseropslag wordt gewist of je keuze wordt vervangen. Bij een nieuwe configuratieversie vragen we je opnieuw om een keuze.",
+            "NEXT_LOCALE (next-intl) is een functionele sessiecookie die zo nodig de taal van de site onthoudt. Firebase Authentication gebruikt browseropslag om beheerders ingelogd te houden. Deze functies werken onafhankelijk van optionele statistieken."
           ]
         },
         {
-          "title": "3. Analytics",
+          "title": "Optionele statistieken",
           "paragraphs": [
-            "Wij gebruiken Vercel Analytics om basisinzichten te krijgen in het websiteverkeer. Vercel Analytics:"
-          ],
-          "list": [
-            "Gebruikt geen cookies",
-            "Verzamelt geen persoonsgegevens",
-            "Identificeert geen individuele bezoekers",
-            "Is standaard AVG/GDPR-compatibel"
+            "Vercel Web Analytics meet bezoeken zonder statistiekencookies te plaatsen. Vercel kan paginapaden, verwijzende pagina’s en apparaatgegevens verwerken. Volgens Vercel vervalt de bezoekidentificatie na 24 uur. Dit staat los van de rapportageperiode."
           ]
         },
         {
-          "title": "4. Cookies beheren",
+          "title": "GPS Lab",
           "paragraphs": [
-            "Omdat deze website geen tracking- of marketingcookies gebruikt, is het niet nodig om cookievoorkeuren te beheren of toestemming te geven.",
-            "Je kunt cookies altijd zelf beheren of verwijderen via de instellingen van je browser."
+            "Als je GPS Lab gebruikt, slaat Sphawn een onvoltooide route op in localStorage als gpsLabDraft_v1. Het concept verloopt niet automatisch en kan via de tool of je browserinstellingen worden gewist. De kaart laadt kaarttegels van OpenStreetMap."
           ]
         },
         {
-          "title": "5. Wijzigingen in deze verklaring",
+          "title": "Je keuze wijzigen of intrekken",
           "paragraphs": [
-            "Deze cookieverklaring kan worden bijgewerkt als de functionaliteit van de website verandert of als er in de toekomst cookies worden toegevoegd."
+            "Open op elk moment Cookie-instellingen in de voettekst. Zet Statistieken uit en sla je voorkeuren op om je toestemming in te trekken. De tools blijven beschikbaar als je optionele statistieken weigert."
           ]
         }
       ],
-      "lastUpdated": "Laatst bijgewerkt: 18 december 2025"
+      "lastUpdated": "Laatst bijgewerkt: 30 november 2026"
     }
   },
    "terms": {
@@ -764,8 +777,7 @@
         {
           "title": "Analytics (Vercel)",
           "paragraphs": [
-            "Deze website maakt gebruik van privacyvriendelijke analytics van Vercel om algemeen websitegebruik te analyseren en de prestaties van de website te verbeteren.",
-            "Deze analytics maken geen gebruik van cookies en zijn niet bedoeld om individuele gebruikers te identificeren."
+            "Vercel Web Analytics meet het gebruik van de site alleen als je toestemming geeft via Cookie-instellingen. Je kunt je toestemming op elk moment intrekken via de voettekst."
           ]
         },
         {

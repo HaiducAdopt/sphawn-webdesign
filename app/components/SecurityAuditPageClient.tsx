@@ -1,5 +1,7 @@
 "use client";
 
+import PrivacyNotice from "./PrivacyNotice";
+
 import {
   useLocale,
   useTranslations,
@@ -268,6 +270,8 @@ export default function SecurityAuditPage() {
             <p className="mt-3 text-sm leading-6 text-white/60">
               {t("formDescription")}
             </p>
+
+            <PrivacyNotice flow="securityAudit" className="mt-3" />
 
             <div className="mt-6 space-y-4">
               <input
