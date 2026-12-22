@@ -2,6 +2,8 @@ import { MetadataRoute } from "next";
 import { collection, getDocs, query, where } from "firebase/firestore";
 import { db } from "@/lib/firestore";
 
+export const revalidate = 3600;
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = "https://www.sphawn.nl";
   const locales = ["en", "nl"] as const;
